@@ -8,6 +8,7 @@ Aplicativo gratuito para Windows que mostra o uso do computador, sugere otimiza�
 
 ## O que ele faz
 
+- Dá uma nota de 0 a 100 para a configuração do PC e mostra o que pode melhorar.
 - Mostra processador, memória, placa de vídeo, disco e rede ao vivo, com histórico de até 30 dias.
 - Mostra o FPS do jogo ao vivo. Essa função pede permissão de administrador.
 - Aplica otimizações do Windows com backup antes, e cada uma pode ser desfeita.
@@ -30,6 +31,10 @@ Os dados do computador ficam no seu PC. O aplicativo consulta esta página para 
 ## Atualizações
 
 Quando há uma versão nova, o aplicativo mostra o botão **Atualizar e reabrir**. Ele só instala arquivos assinados com a chave do projeto.
+
+## Encontrou um problema?
+
+No aplicativo, abra **Relatórios** e use **Relatar problema**. Ele copia um texto sem dados pessoais para você colar em [Issues](https://github.com/joaowermelinger-dev/DiepiOptimizer/issues/new) e contar o que aconteceu.
 
 ## Licenças
 
