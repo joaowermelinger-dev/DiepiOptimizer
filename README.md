@@ -11,6 +11,7 @@ Aplicativo gratuito para Windows que mostra o uso do computador, sugere otimiza�
 - Dá uma nota de 0 a 100 para a configuração do PC e mostra o que pode melhorar.
 - Mostra processador, memória, placa de vídeo, disco e rede ao vivo, com histórico de até 30 dias.
 - Mostra o FPS do jogo ao vivo, também em um quadro pequeno na tela durante o jogo. A medição pede permissão de administrador.
+- Mostra quanto cada programa está baixando e enviando, com a mesma permissão do FPS.
 - Aplica otimizações do Windows com backup antes, e cada uma pode ser desfeita.
 - Limpa arquivos temporários, controla os programas da inicialização e consulta drivers no Windows Update.
 - Avisa quando a placa de vídeo esquenta, a memória enche ou falta espaço em disco.
