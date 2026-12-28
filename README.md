@@ -4,7 +4,7 @@
 
 Aplicativo gratuito para Windows que mostra o uso do computador, sugere otimizações e desfaz o que alterar.
 
-**[Baixar o instalador](https://github.com/joaowermelinger-dev/DiepiOptimizer/releases/latest/download/DiepiOptimizer-Instalador.exe)** (Windows 10 ou 11, 64 bits)
+**[Baixar o instalador](https://github.com/joaowermelinger-dev/DiepiOptimizer/raw/main/download/DiepiOptimizer-Instalador.exe)** (Windows 10 ou 11, 64 bits)
 
 ## O que ele faz
 
